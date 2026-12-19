@@ -1,1 +1,0 @@
-# Razrabotka_mobilnh_prilozheni
